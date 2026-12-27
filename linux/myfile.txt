@@ -1,1 +1,1 @@
-create a new file
+hello linux, this is soft link 
