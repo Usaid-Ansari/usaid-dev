@@ -1,1 +1,1 @@
-learning about soft link
+Hello from Hard Link
